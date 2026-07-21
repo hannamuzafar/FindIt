@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Brand -->
+    <color name="primaryGreen">#889063</color>
+    <color name="darkGreen">#18392B</color>
+
+    <!-- Background -->
+    <color name="lightBackground">#FFFFFF</color>
+    <color name="cardWhite">#F8F8F8</color>
+
+    <!-- Text -->
+    <color name="textBlack">#000000</color>
+    <color name="hintGray">#757575</color>
+
+    <!-- Optional -->
+    <color name="cream">#F5ECE1</color>
+
+</resources>
